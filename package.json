@@ -1,6 +1,9 @@
 {
   "name": "gatsby-starter-developer-diary",
   "private": true,
+  "engines": {
+    "node": "20.x"
+    },
   "description": "A Gatsby blog template designed for web developers. Blazing fast, it includes beautful web developer topic tags and social-media links",
   "version": "0.1.0",
   "author": "willjw3 <https://github.com/willjw3>",
