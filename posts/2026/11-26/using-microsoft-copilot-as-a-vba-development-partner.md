@@ -208,6 +208,6 @@ Let’s connect! I’m active on [LinkedIn](https://www.linkedin.com/in/michaelj
 
 ---
 
-###### ***Are you now confident in using Microsoft Copilot for VBA programming? Do you have other VBA tips you can share with other developers? Please share the article and comment***
+###### ***Are you now confident in using Microsoft Copilot for VBA programming? Do you have other VBA tips you can share with other developers? Please share the article and comment!***
 
 ---
