@@ -1,5 +1,5 @@
 ---
-title: ""
+title: "When Your Gatsby Blog Breaks After Months of Inactivity"
 tags:
   [
     "github",
