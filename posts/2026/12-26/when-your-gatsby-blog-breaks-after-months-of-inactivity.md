@@ -142,6 +142,6 @@ If updating Netlify's settings doesn't resolve the deployment failure, don't be 
 
 ---
 
-###### *Were you able to fix your deployment issue after reading the solutions in this article? Do you have other tips for resolving Gatsby deployment failures? Please share the article and leave a comment*
+###### *Were you able to fix your deployment issue after reading the solutions in this article? Do you have other tips for resolving Gatsby deployment failures? Please share the article and leave a comment!*
 
 ---
