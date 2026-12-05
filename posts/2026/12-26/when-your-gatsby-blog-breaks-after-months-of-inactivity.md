@@ -14,7 +14,7 @@ date: "2026-12-07"
 
 ---
 
-![TN-TXG-154](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/posts/2026/12-26/img/12-07-26/TN-TXG-154.png?raw=true)
+![TN-TXG-154](img/12-07-26/TN-TXG-154.png?raw=true)
 
 ---
 
@@ -87,7 +87,7 @@ After committing the change, Netlify automatically redeployed the site. The buil
 
 ---
 
-![HTML-ATT](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/src/images/HTML-ATT.png?raw=true)
+![HTML-ATT](../../../src/images/HTML-ATT.png)
 
 #### Be sure to listen to the HTML All The Things Podcast!
 
@@ -103,7 +103,7 @@ After committing the change, Netlify automatically redeployed the site. The buil
 
 ### Affiliate & Discount Links!
 
-![CodeMonkey-TryForFree](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/src/images/CodeMonkey-TryForFree.jpeg?raw=true)
+![CodeMonkey-TryForFree](../../../src/images/CodeMonkey-TryForFree.jpeg?raw=true)
 
 **With CodeMonkey, learning can be all fun and games!** CodeMonkey turns education into an engaging experience, helping children evolve from tech consumers to creators. Try CodeMonkey's **FREE trial** and spark a love of coding!
 
@@ -116,7 +116,7 @@ After committing the change, Netlify automatically redeployed the site. The buil
 
 ---
 
-![Scrimba_Banner](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/src/images/Scrimba_Banner.png?raw=true)
+![Scrimba_Banner](../../../src/images/Scrimba_Banner.png?raw=true)
 
 ### Advance your career with a 20% (OR MORE) discount on Scrimba Pro using this [affiliate link](https://scrimba.com/?via=MichaelLarocca)!
 
@@ -138,7 +138,7 @@ If updating Netlify's settings doesn't resolve the deployment failure, don't be 
 
 **Let’s connect! I’m active on** [**LinkedIn**](https://www.linkedin.com/in/michaeljudelarocca/) **and** [**X**](https://twitter.com/MikeJudeLarocca)**.**
 
-![Logo-White-Slogan](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/src/images/Logo-White-Slogan.jpg?raw=true)
+![Logo-White-Slogan](../../../src/images/Logo-White-Slogan.jpg?raw=true)
 
 ---
 
