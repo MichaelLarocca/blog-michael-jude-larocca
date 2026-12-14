@@ -10,7 +10,7 @@ module.exports = {
     name: "Michael Jude Larocca",
     bio: "Technical Writer | Front-End Web Developer | Musician ",
     contacts: {
-      linkedin: "https://www.linkedin.com/in/michael-larocca-9315a3202",
+      linkedin: "https://www.linkedin.com/in/michaeljudelarocca/",
       github: "https://github.com/MichaelLarocca",
       stackoverflow: "https://stackoverflow.com/",
       freecodecamp:
