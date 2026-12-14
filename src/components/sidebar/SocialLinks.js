@@ -33,7 +33,7 @@ const SocialLinks = ({ contacts }) => {
         </span>
       </a>
       <a className="text-secondary" href={contacts.twitter}>
-        <span title="Twitter">
+        <span title="X">
           <FaTwitterSquare size={26} style={{ color: "secondary" }} />
         </span>
       </a>
