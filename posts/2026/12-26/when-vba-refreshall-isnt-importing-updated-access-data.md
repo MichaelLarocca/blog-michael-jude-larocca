@@ -14,7 +14,7 @@ date: "2026-12-14"
 
 ---
 
-![TN-TXG](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/posts/2026/12-26/img/12-14-26/TN-TXG-155.png?raw=true)
+![TN-TXG](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/posts/2026/12-26/img/12-14-26/TN-TXG-155.png?)
 
 ---
 
@@ -70,7 +70,7 @@ If you're experiencing similar issues with missing Access records in Excel, veri
 
 **In connection properties, enabling "Refresh data when opening the file" resolved the missing-record issue I was experiencing.**
 
-![RefreshDataConnection](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/posts/2026/12-26/img/12-14-26/RefreshDataConnection.png?raw=true)
+![RefreshDataConnection](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/posts/2026/12-26/img/12-14-26/RefreshDataConnection.png?)
 
 ---
 
@@ -84,7 +84,7 @@ If you're experiencing similar issues with missing Access records in Excel, veri
 
 ---
 
-![HTML-ATT](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/src/images/HTML-ATT.png?raw=true)
+![HTML-ATT](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/src/images/HTML-ATT.png?)
 
 #### Be sure to listen to the HTML All The Things Podcast!
 
@@ -92,7 +92,7 @@ If you're experiencing similar issues with missing Access records in Excel, veri
 
 ---
 
-![torc_ambassador-ML](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/src/images/torc_ambassador-ML.png?raw=true)
+![torc_ambassador-ML](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/src/images/torc_ambassador-ML.png?)
 
 *Torc is an AI-powered platform and vibrant global network that connects skilled professionals with top opportunities and forward-thinking companies. If you’re interested in joining, you can create a free profile using my referral link:* [*https://platform.torc.dev/#/r/b5QZ7k5h/cp*](https://platform.torc.dev/#/r/b5QZ7k5h/cp)*.*
 
@@ -100,7 +100,7 @@ If you're experiencing similar issues with missing Access records in Excel, veri
 
 ### Affiliate & Discount Links!
 
-![CodeMonkey-TryForFree](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/src/images/CodeMonkey-TryForFree.jpeg?raw=true)
+![CodeMonkey-TryForFree](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/src/images/CodeMonkey-TryForFree.jpeg?)
 
 **With CodeMonkey, learning can be all fun and games!** CodeMonkey turns education into an engaging experience, helping children evolve from tech consumers to creators. Try CodeMonkey's **FREE trial** and spark a love of coding!
 
@@ -113,7 +113,7 @@ If you're experiencing similar issues with missing Access records in Excel, veri
 
 ---
 
-![Scrimba_Banner](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/src/images/Scrimba_Banner.png?raw=true)
+![Scrimba_Banner](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/src/images/Scrimba_Banner.png?)
 
 ### Advance your career with a 20% (OR MORE) discount on Scrimba Pro using this [affiliate link](https://scrimba.com/?via=MichaelLarocca)!
 
@@ -135,7 +135,7 @@ Another takeaway is how useful Microsoft Copilot can be as a VBA development par
 
 **Let’s connect! I’m active on** [**LinkedIn**](https://www.linkedin.com/in/michaeljudelarocca/) **and** [**X**](https://twitter.com/MikeJudeLarocca)**.**
 
-![Logo-White-Slogan](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/src/images/Logo-White-Slogan.jpg?raw=true)
+![Logo-White-Slogan](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/src/images/Logo-White-Slogan.jpg?)
 
 ---
 
