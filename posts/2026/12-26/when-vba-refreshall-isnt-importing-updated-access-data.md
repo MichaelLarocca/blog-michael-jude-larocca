@@ -139,6 +139,6 @@ Another takeaway is how useful Microsoft Copilot can be as a VBA development par
 
 ---
 
-###### *Did enabling "Refresh data when opening the file" solve your issue? Do you have other data connection troubleshooting tips for VBA developers? Please share the article and comment*
+###### *Did enabling "Refresh data when opening the file" solve your issue? Do you have other data connection troubleshooting tips for VBA developers? Please share the article and comment!*
 
 ---
