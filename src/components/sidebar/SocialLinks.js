@@ -4,8 +4,8 @@ import {
   FaGithubSquare,
   FaStackOverflow,
   FaFreeCodeCamp,
+  FaTwitterSquare,
 } from "react-icons/fa"
-import { SiX } from "react-icons/si"
 import "./sidebar.css"
 
 const SocialLinks = ({ contacts }) => {
@@ -34,8 +34,7 @@ const SocialLinks = ({ contacts }) => {
       </a>
       <a className="text-secondary" href={contacts.twitter}>
         <span title="X">
-          {/* <FaTwitterSquare size={26} style={{ color: "secondary" }} /> */}
-          <SiX size={26} style={{ color: "secondary" }} />
+          <FaTwitterSquare size={26} style={{ color: "secondary" }} />
         </span>
       </a>
     </div>
