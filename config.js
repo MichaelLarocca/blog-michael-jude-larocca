@@ -14,7 +14,7 @@ module.exports = {
       github: "https://github.com/MichaelLarocca",
       stackoverflow: "https://stackoverflow.com/",
       freecodecamp:
-        "https://www.freecodecamp.org/fccab1f30e2-e3ae-4d33-944a-659978c16159",
+        "https://www.freecodecamp.org/news/author/MichaelJudeLarocca/",
       twitter: "https://twitter.com/MikeJudeLarocca",
     },
   },
