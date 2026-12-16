@@ -11,7 +11,7 @@ const SocialLinks = ({ contacts }) => {
   return (
     <div className="side-social-links">
       <a className="text-secondary" href={contacts.linkedin}>
-        <span title="Linked In">
+        <span title="LinkedIn">
           <FaLinkedin size={26} style={{ color: "secondary" }} />
         </span>
       </a>
