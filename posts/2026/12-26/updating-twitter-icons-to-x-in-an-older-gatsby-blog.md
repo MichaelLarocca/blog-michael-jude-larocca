@@ -16,7 +16,7 @@ date: "2026-12-21"
 
 ---
 
-![TN-TXG-156](img/12-21-26/TN-TXG-156.png?raw=true)
+![TN-TXG-156](img/12-21-26/TN-TXG-156.png)
 
 ---
 
@@ -109,7 +109,7 @@ When the saved changes deployed, I initially had a slight SVG color problem beca
 
 ---
 
-![HTML-ATT](../../../src/images/HTML-ATT.png?raw=true)
+![HTML-ATT](../../../src/images/HTML-ATT.png)
 
 #### **Be sure to listen to the HTML All The Things Podcast!**
 
@@ -117,7 +117,7 @@ When the saved changes deployed, I initially had a slight SVG color problem beca
 
 ---
 
-![torc_ambassador-ML](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/src/images/torc_ambassador-ML.png?raw=true align="center")
+![torc_ambassador-ML](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/src/images/torc_ambassador-ML.png align="center")
 
 Torc is an AI-powered platform and vibrant global network that connects skilled professionals with top opportunities and forward-thinking companies. If you’re interested in joining, you can create a free profile using my referral link: <https://platform.torc.dev/#/r/b5QZ7k5h/cp>.
 
@@ -125,7 +125,7 @@ Torc is an AI-powered platform and vibrant global network that connects skilled 
 
 ### Affiliate & Discount Links!
 
-![CodeMonkey-TryForFree](../../../src/images/CodeMonkey-TryForFree.jpeg?raw=true)
+![CodeMonkey-TryForFree](../../../src/images/CodeMonkey-TryForFree.jpeg)
 
 With CodeMonkey, learning can be all fun and games! CodeMonkey turns education into an engaging experience, helping children evolve from tech consumers to creators. Try CodeMonkey's FREE trial and spark a love of coding!
 
@@ -138,7 +138,7 @@ With CodeMonkey, learning can be all fun and games! CodeMonkey turns education i
 
 ---
 
-![Scrimba_Banner](../../../src/images/Scrimba_Banner.png?raw=true)
+![Scrimba_Banner](../../../src/images/Scrimba_Banner.png)
 
 ### Advance your career with a 20% (or more) discount on Scrimba Pro using this [affiliate link](https://scrimba.com/?via=MichaelLarocca)!
 
@@ -162,7 +162,7 @@ In coding, there is always more than one solution. When you have a clear goal fo
 
 **Let’s connect! I’m active on** [LinkedIn](https://www.linkedin.com/in/michaeljudelarocca/) **and** [X](https://twitter.com/MikeJudeLarocca).
 
-![Logo-White-Slogan](../../../src/images/Logo-White-Slogan.jpg?raw=true)
+![Logo-White-Slogan](../../../src/images/Logo-White-Slogan.jpg)
 
 ---
 
