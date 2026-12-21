@@ -68,7 +68,7 @@ Minified React error #130
 This error indicates that React encountered something it couldn't recognize as a valid element or component. So, what went wrong? After investigating my project's `package.json` file, I discovered something important:
 
 ```shell
-react-icons": "^3.11.0"
+react-icons: "^3.11.0"
 ```
 
 My Gatsby blog was using an older version of React Icons, which likely didn't include the newer `SiX` component. I considered upgrading React Icons, but I didn't want to introduce additional compatibility problems into my older Gatsby project just to replace one icon. Instead, I decided to look into another approach.
@@ -117,7 +117,7 @@ When the saved changes deployed, I initially had a slight SVG color problem beca
 
 ---
 
-![torc_ambassador-ML](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/src/images/torc_ambassador-ML.png align="center")
+![torc_ambassador-ML](../../../src/images/torc_ambassador-ML.png)
 
 Torc is an AI-powered platform and vibrant global network that connects skilled professionals with top opportunities and forward-thinking companies. If you’re interested in joining, you can create a free profile using my referral link: <https://platform.torc.dev/#/r/b5QZ7k5h/cp>.
 
