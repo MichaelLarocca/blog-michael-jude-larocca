@@ -166,6 +166,6 @@ In coding, there is always more than one solution. When you have a clear goal fo
 
 ---
 
-###### *Have you ever encountered compatibility issues when updating an older application? Or discovered that the solution was already in your existing code? Please share the article and comment*
+###### *Have you ever encountered compatibility issues when updating an older application? Or discovered that the solution was already in your existing code? Please share the article and comment!*
 
 ---
