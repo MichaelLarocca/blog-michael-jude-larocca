@@ -3,8 +3,7 @@ import {
     FaLinkedin,
     FaGithubSquare,
     FaStackOverflow,
-    FaFreeCodeCamp,
-    FaTwitterSquare
+    FaFreeCodeCamp
 } from "react-icons/fa"
 
 import "../layout.css"
