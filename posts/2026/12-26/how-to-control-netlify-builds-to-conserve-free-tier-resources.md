@@ -178,6 +178,6 @@ Although my experience involves a Gatsby blog, the same principle can apply to o
 
 ---
 
-###### *Do you now better understand the difference between stopping builds and stopping auto publishing? Do you have tips for conserving free-tier resources? Please share the article and comment*
+###### *Do you now better understand the difference between stopping builds and stopping auto publishing? Do you have tips for conserving free-tier resources? Please share the article and comment!*
 
 ---
