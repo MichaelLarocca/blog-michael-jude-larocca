@@ -123,7 +123,7 @@ You can learn more in Netlify's official documentation:
 
 ---
 
-![HTML-ATT](../../../images/HTML-ATT.png)
+![HTML-ATT](../../../src/images/HTML-ATT.png)
 
 #### Be sure to listen to the HTML All The Things Podcast!
 
@@ -131,7 +131,7 @@ You can learn more in Netlify's official documentation:
 
 ---
 
-![torc_ambassador-ML](../../../images/torc_ambassador-ML.png)
+![torc_ambassador-ML](../../../src/images/torc_ambassador-ML.png)
 
 *Torc is an AI-powered platform and vibrant global network that connects skilled professionals with top opportunities and forward-thinking companies. If you’re interested in joining, you can create a free profile using my referral link:* [*https://platform.torc.dev/#/r/b5QZ7k5h/cp*](https://platform.torc.dev/#/r/b5QZ7k5h/cp)*.*
 
@@ -139,7 +139,7 @@ You can learn more in Netlify's official documentation:
 
 ### Affiliate & Discount Links!
 
-![CodeMonkey-TryForFree](../../../images/CodeMonkey-TryForFree.jpeg)
+![CodeMonkey-TryForFree](../../../src/images/CodeMonkey-TryForFree.jpeg)
 
 **With CodeMonkey, learning can be all fun and games!** CodeMonkey turns education into an engaging experience, helping children evolve from tech consumers to creators. Try CodeMonkey's **FREE trial** and spark a love of coding!
 
@@ -152,7 +152,7 @@ You can learn more in Netlify's official documentation:
 
 ---
 
-![Scrimba_Banner](../../../images/Scrimba_Banner.png)
+![Scrimba_Banner](../../../src/images/Scrimba_Banner.png)
 
 ### Advance your career with a 20% (OR MORE) discount on Scrimba Pro using this [affiliate link](https://scrimba.com/?via=MichaelLarocca)!
 
@@ -174,7 +174,7 @@ Although my experience involves a Gatsby blog, the same principle can apply to o
 
 **Let’s connect! I’m active on** [**LinkedIn**](https://www.linkedin.com/in/michaeljudelarocca/) **and** [**X**](https://twitter.com/MikeJudeLarocca)**.**
 
-![Logo-White-Slogan](../../../images/Logo-White-Slogan.jpg?)
+![Logo-White-Slogan](../../../src/images/Logo-White-Slogan.jpg?)
 
 ---
 
