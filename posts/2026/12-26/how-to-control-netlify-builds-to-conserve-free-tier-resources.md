@@ -13,7 +13,7 @@ date: "2026-12-28"
 
 ---
 
-![TXG-157](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/posts/2026/12-26/img/12-28-26/TN-TXG-157.png?raw=true align="center")
+![TXG-157](img/12-28-26/TN-TXG-157.png)
 
 ---
 
@@ -35,7 +35,7 @@ I would first write my articles by hand with paper and pencil. I even created my
 
 ---
 
-![Team Builds Status](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/posts/2026/12-26/img/12-28-26/TeamBuildsStatus.png?raw=true align="center")
+![Team Builds Status](img/12-28-26/TeamBuildsStatus.png)
 
 ###### *My Netlify Starter Legacy account showing 146 of 300 build minutes used during the December 12 to January 11, 2027 usage period.*
 
@@ -90,7 +90,7 @@ Over time, my writing workflow evolved. I now use Grammarly to draft articles, H
 
 ---
 
-![Builds Are Stopped](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/posts/2026/12-26/img/12-28-26/BuildsAreStopped.png?raw=true align="center")
+![Builds Are Stopped](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/posts/2026/12-26/img/12-28-26/BuildsAreStopped.png)
 
 ###### *Netlify displaying the "Builds are stopped" status for my Gatsby blog.*
 
@@ -123,7 +123,7 @@ You can learn more in Netlify's official documentation:
 
 ---
 
-![HTML-ATT](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/src/images/HTML-ATT.png?raw=true align="center")
+![HTML-ATT](../../../images/HTML-ATT.png)
 
 #### Be sure to listen to the HTML All The Things Podcast!
 
@@ -131,7 +131,7 @@ You can learn more in Netlify's official documentation:
 
 ---
 
-![torc_ambassador-ML](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/src/images/torc_ambassador-ML.png?raw=true align="center")
+![torc_ambassador-ML](../../../images/torc_ambassador-ML.png)
 
 *Torc is an AI-powered platform and vibrant global network that connects skilled professionals with top opportunities and forward-thinking companies. If you’re interested in joining, you can create a free profile using my referral link:* [*https://platform.torc.dev/#/r/b5QZ7k5h/cp*](https://platform.torc.dev/#/r/b5QZ7k5h/cp)*.*
 
@@ -139,7 +139,7 @@ You can learn more in Netlify's official documentation:
 
 ### Affiliate & Discount Links!
 
-![CodeMonkey-TryForFree](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/src/images/CodeMonkey-TryForFree.jpeg?raw=true align="center")
+![CodeMonkey-TryForFree](../../../images/CodeMonkey-TryForFree.jpeg)
 
 **With CodeMonkey, learning can be all fun and games!** CodeMonkey turns education into an engaging experience, helping children evolve from tech consumers to creators. Try CodeMonkey's **FREE trial** and spark a love of coding!
 
@@ -152,7 +152,7 @@ You can learn more in Netlify's official documentation:
 
 ---
 
-![Scrimba_Banner](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/src/images/Scrimba_Banner.png?raw=true align="center")
+![Scrimba_Banner](../../../images/Scrimba_Banner.png)
 
 ### Advance your career with a 20% (OR MORE) discount on Scrimba Pro using this [affiliate link](https://scrimba.com/?via=MichaelLarocca)!
 
@@ -174,7 +174,7 @@ Although my experience involves a Gatsby blog, the same principle can apply to o
 
 **Let’s connect! I’m active on** [**LinkedIn**](https://www.linkedin.com/in/michaeljudelarocca/) **and** [**X**](https://twitter.com/MikeJudeLarocca)**.**
 
-![Logo-White-Slogan](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/src/images/Logo-White-Slogan.jpg?raw=true align="center")
+![Logo-White-Slogan](../../../images/Logo-White-Slogan.jpg?)
 
 ---
 
