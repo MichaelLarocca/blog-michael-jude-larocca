@@ -90,7 +90,7 @@ Over time, my writing workflow evolved. I now use Grammarly to draft articles, H
 
 ---
 
-![Builds Are Stopped](https://github.com/MichaelLarocca/blog-michael-jude-larocca/blob/main/posts/2026/12-26/img/12-28-26/BuildsAreStopped.png)
+![Builds Are Stopped](img/12-28-26/BuildsAreStopped.png)
 
 ###### *Netlify displaying the "Builds are stopped" status for my Gatsby blog.*
 
